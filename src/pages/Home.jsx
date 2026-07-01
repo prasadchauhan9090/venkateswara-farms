@@ -33,7 +33,7 @@ const Home = () => {
           </div>
           <div className="products-grid" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))' }}>
             <div className="product-card" style={{ overflow: 'hidden', borderRadius: '12px' }}>
-              <img src="https://images.unsplash.com/photo-1524024973431-2ad916746881?auto=format&fit=crop&w=800&q=80" alt="Goat" style={{ width: '100%', height: '300px', objectFit: 'cover' }} />
+              <img src="https://images.unsplash.com/photo-1583569704259-7f37ccb83143?auto=format&fit=crop&w=800&q=80" alt="Goat" style={{ width: '100%', height: '300px', objectFit: 'cover' }} />
               <div className="product-info text-center" style={{ padding: '1rem' }}>
                 <h3 className="text-primary">Premium Goats (Mutton)</h3>
               </div>

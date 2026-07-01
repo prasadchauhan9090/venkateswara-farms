@@ -8,7 +8,7 @@ const products = [
     desc: 'Premium cut & cleaned mutton. Tender and full of flavor.',
     price: 850,
     unit: 'kg',
-    img: 'https://images.unsplash.com/photo-1603048297172-c92544798d5e?auto=format&fit=crop&w=600&q=80',
+    img: 'https://images.unsplash.com/photo-1583569704259-7f37ccb83143?auto=format&fit=crop&w=600&q=80',
     badge: 'Best Seller'
   },
   {
