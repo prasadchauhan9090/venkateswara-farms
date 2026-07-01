@@ -25,6 +25,29 @@ const Home = () => {
         </div>
       </section>
 
+      <section className="section">
+        <div className="container">
+          <div className="text-center mb-4">
+            <h2 className="text-primary mb-1">Our Farm Animals</h2>
+            <p className="text-muted">Raised with care in their natural habitat</p>
+          </div>
+          <div className="products-grid" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))' }}>
+            <div className="product-card" style={{ overflow: 'hidden', borderRadius: '12px' }}>
+              <img src="https://images.unsplash.com/photo-1524024973431-2ad916746881?auto=format&fit=crop&w=800&q=80" alt="Goat" style={{ width: '100%', height: '300px', objectFit: 'cover' }} />
+              <div className="product-info text-center" style={{ padding: '1rem' }}>
+                <h3 className="text-primary">Premium Goats (Mutton)</h3>
+              </div>
+            </div>
+            <div className="product-card" style={{ overflow: 'hidden', borderRadius: '12px' }}>
+              <img src="https://images.unsplash.com/photo-1563209259-281ce13d2946?auto=format&fit=crop&w=800&q=80" alt="Hen" style={{ width: '100%', height: '300px', objectFit: 'cover' }} />
+              <div className="product-info text-center" style={{ padding: '1rem' }}>
+                <h3 className="text-primary">Country Hens</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="section bg-light" id="about">
         <div className="container">
           <div className="text-center mb-4">
