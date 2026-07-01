@@ -10,7 +10,7 @@ const Cart = () => {
       <div className="cart-layout">
         <div className="cart-items">
           <div className="cart-item">
-            <img src="https://images.unsplash.com/photo-1583569704259-7f37ccb83143?auto=format&fit=crop&w=200&q=80" alt="Mutton" className="cart-item-img" />
+            <img src="https://upload.wikimedia.org/wikipedia/commons/b/b2/Domestic_Goat_Portrait.jpg" alt="Mutton" className="cart-item-img" />
             <div className="cart-item-details">
               <h3 className="mb-1">Farm Fresh Mutton</h3>
               <p className="text-muted mb-1">Weight: 1 kg</p>
@@ -27,7 +27,7 @@ const Cart = () => {
           </div>
           
           <div className="cart-item">
-            <img src="https://images.unsplash.com/photo-1587593810167-a84920ea0781?auto=format&fit=crop&w=200&q=80" alt="Chicken" className="cart-item-img" />
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a2/Brown_Leghorn_rooster_in_Australia.jpg" alt="Chicken" className="cart-item-img" />
             <div className="cart-item-details">
               <h3 className="mb-1">Country Chicken</h3>
               <p className="text-muted mb-1">Weight: 2 kg</p>
