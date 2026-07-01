@@ -8,7 +8,7 @@ const products = [
     desc: 'Premium cut & cleaned mutton. Tender and full of flavor.',
     price: 850,
     unit: 'kg',
-    img: 'https://upload.wikimedia.org/wikipedia/commons/b/b2/Domestic_Goat_Portrait.jpg',
+    img: '/goat.png',
     badge: 'Best Seller'
   },
   {
@@ -17,7 +17,7 @@ const products = [
     desc: 'Freshly cut and cleaned country chicken.',
     price: 650,
     unit: 'kg',
-    img: 'https://upload.wikimedia.org/wikipedia/commons/a/a2/Brown_Leghorn_rooster_in_Australia.jpg',
+    img: '/hen.png',
   },
   {
     id: 3,
@@ -25,7 +25,7 @@ const products = [
     desc: 'Healthy, naturally raised live country chicken.',
     price: 600,
     unit: 'kg',
-    img: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Male_and_female_chicken_sitting_together.jpg/800px-Male_and_female_chicken_sitting_together.jpg',
+    img: '/hen.png',
   }
 ];
 
